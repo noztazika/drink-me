@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+   <title>Drink Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=IM+FELL+English+SC&display=swap" rel="stylesheet">
+
+
+
+<style>
+   body {text-align: center;
+      background-color: #1d2921;
+      color: #f5ead5;
+      font-family: "IM FELL English SC", serif;
+      padding-top: 50px;
+   }
+
+   h1 {
+      font-size: 42px;
+   }
+
+   p {
+      font-size: 20px;
+   }
+
+   .bottles {
+      display: flex; 
+      justify-content: center;
+      align-items: center; 
+      flex-wrap: wrap; 
+      gap: 25px; 
+      margin-top: 40px;
+   }
+
+   button { 
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 10px;
+   }
+
+   button img {
+      width: 150px; 
+      height: auto;
+      transition: transform 0.3s ease;
+   }
+
+   button:hover img {
+      transform: scale(1.1);
+   }
+
+   #message {
+      margin-top: 35px;
+      font-size: 24px;
+   }
+
+​   </style>
+​</head>
+<body>
+<!-- 
+I have no voice, yet I tell stories.
+I have no feet, yet I travel through time.
+I have no roots, yet I belong to  every garden.
+What am I? 
+-->
+   <h1>Three Glass Bottles</h1>
+   <h2>Drink, Forget or Love</h2>
+   <p>Which bottle do you choose?</p>
+   <div>
+<button onclick="chooseBottle('drink')">
+   <img src="Drink.png" alt="Drink Me">
+</button>
+
+<button onclick="chooseBottle('forget')">
+   <img src="Forget.png" alt="Forget Me">
+</button>
+
+<button onclick="chooseBottle('love')">
+   <img src="Love.png" alt="Love Me">
+</button>
+   </div>​
+
+   <p id="message"></p>
+   <script>
+      function chooseBottle(bottle) 
+      {
+         const message = document.getElementById("message");
+         if (bottle === "drink") {message.textContent = "Nothing happens...";} 
+         else if (bottle === "forget") {message.textContent = "You feel a little dizzy...";} 
+         else if (bottle === "love") {message.textContent = "You have found the right path!";}
+      }
+</script>
+​
+​</body>
+​</html>
+
+
